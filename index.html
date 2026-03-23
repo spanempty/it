@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scientific Calculator</title>
+    <link rel="icon" href="./assets/calculator.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="calculator">
+      <h2 style="display: block; width: 100%; margin-bottom: 5px">
+        Kasa (かさ)
+      </h2>
+      <input type="text" id="display" />
+      <div class="buttons scientific">
+        <button class="button" onclick="">Shift</button>
+        <button class="button" onclick="">Alpha</button>
+        <button class="button" onclick="">^</button>
+        <button class="button" onclick="">v</button>
+        <button class="button" onclick="">mode</button>
+        <button class="button" onclick="">on</button>
+
+        <button class="button" onclick="">x⁻²</button>
+        <button class="button" onclick="appendToDisplay('C')">nCr</button>
+        <button class="button" onclick=""><</button>
+        <button class="button" onclick="">></button>
+        <button class="button" onclick="appendToDisplay('Pol(')">Pol(</button>
+        <button class="button" onclick="appendToDisplay('cube(')">x³</button>
+
+        <button class="button" onclick="">aᵈᐟᶜ</button>
+        <button class="button" onclick="appendToDisplay('sqrt(')">√</button>
+        <button class="button" onclick="appendToDisplay('pow(')">x²</button>
+        <button class="button" onclick="appendToDisplay('^')">^</button>
+        <button class="button" onclick="appendToDisplay('log(')">log</button>
+        <button class="button" onclick="appendToDisplay('ln(')">ln</button>
+
+        <button class="button" onclick="appendToDisplay('-')">(-)</button>
+        <button class="button" onclick="appendToDisplay('°')">°'"</button>
+        <button class="button" onclick="">hyp</button>
+        <button class="button" onclick="appendToDisplay('sin(')">sin</button>
+        <button class="button" onclick="appendToDisplay('cos(')">cos</button>
+        <button class="button" onclick="appendToDisplay('tan(')">tan</button>
+
+        <button class="button" onclick="">RCL</button>
+        <button class="button" onclick="">ENG</button>
+        <button class="button" onclick="">(</button>
+        <button class="button" onclick="">)</button>
+        <button class="button" onclick="">'</button>
+        <button class="button" onclick="">M+</button>
+      </div>
+      <div class="buttons non-scientific">
+        <button class="button" onclick="appendToDisplay('7')">7</button>
+        <button class="button" onclick="appendToDisplay('8')">8</button>
+        <button class="button" onclick="appendToDisplay('9')">9</button>
+        <button class="button danger-button" onclick="backspace()">DEL</button>
+        <button class="button danger-button" onclick="clearDisplay()">C</button>
+
+        <button class="button" onclick="appendToDisplay('4')">4</button>
+        <button class="button" onclick="appendToDisplay('5')">5</button>
+        <button class="button" onclick="appendToDisplay('6')">6</button>
+        <button class="button" onclick="appendToDisplay('*')">×</button>
+        <button class="button" onclick="appendToDisplay('/')">÷</button>
+
+        <button class="button" onclick="appendToDisplay('1')">1</button>
+        <button class="button" onclick="appendToDisplay('2')">2</button>
+        <button class="button" onclick="appendToDisplay('3')">3</button>
+
+        <button class="button" onclick="appendToDisplay('+')">+</button>
+        <button class="button" onclick="appendToDisplay('-')">-</button>
+
+        <button class="button" onclick="appendToDisplay('0')">0</button>
+
+        <button
+          class="button"
+          onclick="appendToDisplay('.')"
+          style="content: '.'; font-size: 30px"
+        >
+          .
+        </button>
+        <button class="button" onclick="appendToDisplay('E')">EXP</button>
+        <button class="button" onclick="appendToDisplay()">Ans</button>
+
+        <button class="button accent-button" onclick="calculate()">=</button>
+      </div>
+    </div>
+    <div class="menu">
+      <button class="theme-toggle"></button>
+      <details class="dropdown">
+        <summary>
+          <img
+            src="./assets/picklist-type-svgrepo-com.svg"
+            alt=""
+            class="image"
+          />
+        </summary>
+        <ul>
+          <h2>Group members</h2>
+          <li>1, Amanuel Daelegn</li>
+          <li>2, Eyueal Tekle</li>
+          <li>3, Nahom Getachew</li>
+        </ul>
+      </details>
+    </div>
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p>&copy; 2026 Scientific Calculator</p>
+        <p>Designed &amp; developed by Amanuel, Michael &amp; Nahom</p>
+      </div>
+    </footer>
+  </body>
+</html>

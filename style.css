@@ -1,0 +1,200 @@
+/* Default Light Theme */
+:root {
+  --bg-color: #d4d4d4;
+  --primary-color: #ffffff;
+  --secondary-color: #b3b3b3;
+  --tertiary-color: #777777;
+  --accent-color: #007bff;
+}
+
+/* Dark Theme overrides */
+[data-theme="dark"] {
+  --bg-color: #1e1e1e;
+  --primary-color: #252526;
+  --secondary-color: #2d2d30;
+  --tertiary-color: #3e3e42;
+  --accent-color: #b46900;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--primary-color);
+  transition: background-color 0.3s, color 0.3s;
+  color: black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.calculator {
+  background-color: var(--bg-color);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 0px 10px var(--tertiary-color);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#display {
+  width: 100%;
+  height: 80px;
+
+  margin-bottom: 30px;
+  padding: 10px;
+  font-size: 30px;
+  text-align: right;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.buttons {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns: repeat(6, 0.5fr);
+  gap: 15px;
+
+  user-select: none;
+}
+
+.buttons.non-scientific {
+  margin-top: 30px;
+  grid-template-columns: repeat(5, 0.6fr);
+}
+
+.button {
+  width: 100%;
+  height: 40px;
+
+  background-color: var(--secondary-color);
+  border: none;
+  border-right: 4px solid #000000;
+  border-bottom: 4px solid #000000;
+  font-size: 20px;
+}
+
+.button:active {
+  width: 100%;
+
+  border-right: 6px solid #000000;
+  border-bottom: 6px solid #000000;
+}
+
+.accent-button {
+  background-color: var(--accent-color);
+}
+
+.danger-button {
+  background-color: #dc3545;
+}
+
+.menu {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.theme-toggle {
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  border-radius: 50%;
+  background-color: var(--tertiary-color);
+  font-size: 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  width: 30px;
+  height: 30px;
+}
+
+summary {
+  width: 50px;
+  height: 50px;
+
+  list-style: none;
+  cursor: pointer;
+  background: var(--accent-color);
+  color: white;
+  border-radius: 5px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropdown ul {
+  width: 450px;
+  margin-top: 10px;
+  padding: 10px;
+
+  background: var(--bg-color);
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: absolute;
+  list-style: none;
+  cursor: default;
+}
+
+/* Footer styles */
+.site-footer {
+  width: 100%;
+  padding: 10px 0;
+
+  background-color: var(--secondary-color);
+  color: var(--tertiary-color);
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.2);
+
+  position: fixed;
+  bottom: 0;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+
+  font-size: 14px;
+}
+
+.footer-nav {
+  margin-top: 5px;
+}
+
+.footer-nav a {
+  margin: 0 5px;
+
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.footer-nav .separator {
+  margin: 0 5px;
+
+  color: var(--tertiary-color);
+}
